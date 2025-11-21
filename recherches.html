@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SammBlog - Accueil</title>
+    <link href="https://fonts.googleapis.com/css2?family=Aptos:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <a href="index.html" class="logo">SammBlog</a>
+            <nav>
+                <ul>
+                    <li><a href="recherches.html">Recherches</a></li>
+                    <li><a href="ressources.html">Ressources</a></li>
+                    <li><a href="histoires.html">Histoires</a></li>
+                    <li><a href="contact.html">Infos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <a-waves>
+        <svg class="js-svg"></svg>
+    </a-waves>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Recherches</h1>
+            <p>Mes différents projets de recherche.</p>
+        </div>
+    </section>
+
+    <main class="main-content">
+        <section id="articles">
+            <h2 class="section-title">Articles récents</h2>
+            <div class="articles-grid">
+                <div class="article-card" data-article-id="1">
+                    <div class="article-image"><img src="images/biodmarine.jpg"></div>
+                    <div class="article-content">
+                        <div class="article-date">Mai 2025</div>
+                        <h3 class="article-title">La biodiversité marine souffre-t-elle d'un biais de représentativité dans la discussion sur la santé psychologique ?</h3>
+                        <p class="article-excerpt">Revue de littérature faite dans le cadre d'un stage à l'institut Jean Nicod, sous la direction de Roberto Casati.</p>
+                        <span class="article-tag">Article</span>
+                    </div>
+                </div>
+
+                <div class="article-card" data-article-id="2">
+                    <div class="article-image"><img src="images/love.jpg"></div>
+                    <div class="article-content">
+                        <div class="article-date">Avril 2025</div>
+                        <h3 class="article-title">Does common sense beliefs on love influence the importance it has for us ?</h3>
+                        <p class="article-excerpt">Projet d'analyse de données pour évaluer l'influence des mythes de sens commun sur l'amour, dirigé par Valentin Thouzeau.</p>
+                        <span class="article-tag">Article</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal pour lire les articles -->
+    <div id="articleModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-body">
+                <h2 id="modalTitle"></h2>
+                <div class="modal-meta">
+                    <span id="modalDate" class="modal-date"></span>
+                    <span id="modalTag" class="modal-tag"></span>
+                </div>
+                <div id="modalBody" class="modal-text"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Données des articles (stockées en data-attributes) -->
+    <script type="application/json" id="articlesData">
+    {
+        "1": {
+            "title": "La biodiversité marine souffre-t-elle d'un biais de représentativité dans la discussion sur la santé psychologique ?",
+            "date": "Mai 2025",
+            "tag": "Article",
+
+            "content": "<p>Il est de plus en plus reconnu que la biodiversité a un impact positif sur la santé mentale. Pourtant, il apparaît dans ce contexte de recherche que l’on ne s’intéresse qu’à la biodiversité terrestre. A l’aide d’une revue de littérature (n=23) et d’une analyse lexicale, nous essaierons de vérifier si la biodiversité marine souffre d’un biais de représentativité dans ce champ de la recherche scientifique. Nos résultats indiquent que la biodiversité marine est moins étudiée, moins évoquée, et plus éloignée lexicalement de la biodiversité générale que la biodiversité terrestre. Outre les différences de taille entre les glossaires utilisés pour l’étude, nous proposons deux raisons à ce constat : les sociétés humaines ont un manque d’exposition à la biodiversité marine par rapport à la biodiversité terrestre, qui se transfère immédiatement à l’intérieur du champ de recherche de la psychologie ; et le terme de biodiversité est mal employé car utilisé dans un trop grand panel de discours. Finalement, nous proposons quelques solutions à envisager pour la résolution de ce problème.</p><a href='documents/Jules_Chevrinais_Rapport_de_stage.pdf' download class='btn-download'>📥 Télécharger le PDF</a>"
+        },
+        "2": {
+            "title": "Does common sense beliefs on love influence the importance it has for us ?",
+            "date": "Avril 2025",
+            "tag": "Article",
+            "content": "<p>Romantic elements have increased in Eurasian literary fiction over the past millennium (Baumard et al., 2022), resulting in the predominance of common sense beliefs on love (Ouellet, 1996). In this article, we try to go further by analyzing if the accordance of an individual to this beliefs is correlated to the importance he gives to romantic relationships. Is the subjective importance of romantic relationships correlated with the accordance to common sense beliefs ?</p><a href='documents/Jules_Chevrinais_rapport_love.pdf' download class='btn-download'>📥 Télécharger le PDF</a>"
+        }
+    }
+    </script>
+
+    <footer>
+        <p>&copy; 2025 SammBlog. Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

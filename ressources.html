@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SammBlog - Accueil</title>
+    <link href="https://fonts.googleapis.com/css2?family=Aptos:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <a href="index.html" class="logo">SammBlog</a>
+            <nav>
+                <ul>
+                    <li><a href="recherches.html">Recherches</a></li>
+                    <li><a href="ressources.html">Ressources</a></li>
+                    <li><a href="histoires.html">Histoires</a></li>
+                    <li><a href="contact.html">Infos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <a-waves>
+        <svg class="js-svg"></svg>
+    </a-waves>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Ressources</h1>
+            <p>Des liens et des réflexions que je trouve intéressantes...</p>
+        </div>
+    </section>
+
+    <main class="main-content">
+        <section>
+            <h2 class="section-title">Quelques ressources intéressantes</h2>
+            <div class="articles-grid">
+                <div class="article-card" data-article-id="r1">
+                    <div class="article-image"><img src="images/thinkerlove.jpg"></div>
+                    <div class="article-content">
+                        <h3 class="article-title">Ressources sur l'amour</h3>
+                        <p class="article-excerpt">Quelques ressources trouvées lorsque je me documentais sur l'amour.</p>
+                        <span class="article-tag">Documentation</span>
+                    </div>
+                </div>
+                <div class="article-card" data-article-id="r2">
+                    <div class="article-image"><img src="images/OIP.jpg"></div>
+                    <div class="article-content">
+                        <h3 class="article-title">Masterclass</h3>
+                        <p class="article-excerpt">Toutes mes oeuvres artistiques préférées !</p>
+                        <span class="article-tag">Préférences</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal pour lire les articles -->
+    <div id="articleModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-body">
+                <h2 id="modalTitle"></h2>
+                <div class="modal-meta">
+                    <span id="modalTag" class="modal-tag"></span>
+                </div>
+                <div id="modalBody" class="modal-text"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Données des ressources -->
+<script type="application/json" id="articlesData">
+{
+    "r1": {
+        "title": "Ressources sur l'amour",
+        "tag": "Documentation",
+        "content": "<ul><li><a href='https://www.scienceshumaines.com/petite-histoire-de-l-amour-a-travers-les-ages_fr_14435.html'>Petite histoire de l’amour à travers les âges - Denis de Rougemont</a></li><li><a href='https://hal.science/hal-03860431v2'>Évolution culturelle de l’amour dans l’histoire de la littérature</a></li><li><a href='https://www.magicmaman.com/ces-croyances-qui-vous-empechent-sans-doute-d-etre-heureux-en-couple,3700670.asp'>Les 5 croyances qui empêchent d’être heureux en couple - Camille Rochet</a></li><li>Révolution amoureuse - Carol Herrera Gomez</li><li><a href='https://youtu.be/kddkCA58ivQ?si=D52Uy3zDPIxJdH3F'>Le podcast du cœur sur la table</a></li><li><a href='https://youtu.be/6qbpUH6hzz0?si=4p0ackIoTuM0vSfj'>Croyons-nous encore à l’amour - ARTE avec Eva Illouz</a></li><li><a href='https://youtu.be/cx1CaaC-jwk?si=Mdp9o19lqWqUQbMa'>La douleur d’une rupture amoureuse - Lacrimosophia</a></li><li>Les 5 langages de l’amour - Gary Chapman</li><li><a href='https://www.philomag.com/articles/lamour-est-mort-vive-nos-amours'>L’amour est mort, vive nos amours</a></li><li><a href='https://youtu.be/TUqHr91RgdE?si=Uz0hnAPFEIlLEDj-'>L’amour moderne - Émile Roy</a></li></ul>"
+    },
+    "r2": {
+        "title": "Masterclass",
+        "tag": "Préférences",
+        "content": "<h3>Films</h3><ul><li>Interstellar</li><li>Oppenheimer</li><li>Le prestige</li><li>Dunkerque</li><li>The guilty</li><li>Le grand bleu</li><li>Goliath</li><li>The pursuit of happiness</li><li>Bac nord</li><li>Banlieusards</li><li>Les misérables</li><li>La French</li><li>Joker</li><li>Dragons 2</li><li>Fantastic mister Fox</li><li>Le ballon d’or</li><li>TASM et TASM 2</li><li>Indomptables</li><li>Le cercle des poètes disparus</li><li>Manchester by the sea</li></ul><h3>Séries</h3><ul><li>Arcane</li><li>Game of thrones</li><li>Friends</li><li>Cyberpunk : edge runners</li><li>Bref 2</li></ul><h3>Animés</h3><ul><li>Jujutsu kaisen</li><li>Vinland saga</li><li>My hero academia</li><li>Psycho-pass</li><li>Shingeki no kyojin</li><li>Your name</li><li>Your lie in april</li><li>Mon voisin Totoro</li></ul><h3>Jeux vidéos</h3><ul><li>Red dead Redemption 2</li><li>Ori and the blind forest</li><li>Ori and the will-O-wisps</li><li>Geometry Dash</li><li>Outer Wilds</li></ul><h3>Chaînes YouTube</h3><ul><li>Ego</li><li>Spline LND</li><li>Léo Duff</li><li>The Great Review</li><li>Emile Roy</li></ul><h3>Metal</h3><ul><li>Slipknot</li><li>I prevail</li><li>Dream Theater</li><li>Animals as leaders</li><li>Don Broco</li><li>Architects</li><li>Rammstein</li><li>Tool</li><li>Gojira</li><li>Foo fighters</li></ul><h3>Rap</h3><ul><li>Hugo TSR</li><li>Ben plg</li></ul><h3>Alternative</h3><ul><li>Fontaines DC</li><li>Alt J</li></ul><h3>Chillthink</h3><ul><li>The xx</li><li>Isaac Delusion</li><li>M83</li><li>Archive</li><li>Le Wanski</li></ul><h3>Variété française (new gen)</h3><ul><li>Johnny Jane</li><li>Coquelicot Carabine</li><li>MPL</li></ul>"
+    }
+}
+</script>
+
+    <footer>
+        <p>&copy; 2025 SammBlog. Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

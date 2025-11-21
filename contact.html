@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SammBlog - Accueil</title>
+    <link href="https://fonts.googleapis.com/css2?family=Aptos:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <a href="index.html" class="logo">SammBlog</a>
+            <nav>
+                <ul>
+                    <li><a href="recherches.html">Recherches</a></li>
+                    <li><a href="ressources.html">Ressources</a></li>
+                    <li><a href="histoires.html">Histoires</a></li>
+                    <li><a href="contact.html">Infos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <a-waves>
+        <svg class="js-svg"></svg>
+    </a-waves>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Informations</h1>
+            <p>Voici mes coordonnées.</p>
+        </div>
+    </section>
+
+    <main class="main-content">
+        <section class="contact-section">
+            <h2 class="section-title">Me contacter</h2>
+            <div class="contact-container">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Nom</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="6" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Envoyer</button>
+                </form>
+
+                <div class="contact-info">
+                    <h3>Mes infos</h3>
+                    <ul>
+                        <li>Email : <u>j.chevrinais@orange.fr</u></li>
+                        <li><a href="documents/Resume_Jules_Chevrinais.pdf" download>Télécharger mon CV</a></li>
+                        <li> </li>
+                        <li><a href="https://www.instagram.com/iulecvn/" target="_blank">Mon instagram</a></li>
+                        <li><a href="https://www.linkedin.com/in/jules-chevrinais-a03594387/" target="_blank">Mon Linkedin</a></li>
+                        <li><a href="https://www.polarsteps.com/ChevrinaisJules" target="_blank">Mon PolarSteps</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 SammBlog. Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

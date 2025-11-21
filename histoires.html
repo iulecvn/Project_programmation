@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SammBlog - Accueil</title>
+    <link href="https://fonts.googleapis.com/css2?family=Aptos:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <a href="index.html" class="logo">SammBlog</a>
+            <nav>
+                <ul>
+                    <li><a href="recherches.html">Recherches</a></li>
+                    <li><a href="ressources.html">Ressources</a></li>
+                    <li><a href="histoires.html">Histoires</a></li>
+                    <li><a href="contact.html">Infos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <a-waves>
+        <svg class="js-svg"></svg>
+    </a-waves>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Histoires</h1>
+            <p>Ici, je partage quelques histoires, souvenirs et autres anecdotes...</p>
+        </div>
+    </section>
+
+    <main class="main-content">
+        <section>
+            <h2 class="section-title">Histoires à découvrir</h2>
+            <div class="articles-grid">
+                <div class="article-card" data-article-id="h1">
+                    <div class="article-image"><img src="images/cheveux/flippant.JPG"></div>
+                    <div class="article-content">
+                        <div class="article-date">Avril 2023</div>
+                        <h3 class="article-title">Rasage de tête</h3>
+                        <p class="article-excerpt">Avec un de mes meilleurs copains, on ne s'était pas coupé les cheveux depuis le début de notre année de prépa. Pour remédier à ça, notre groupe d'amis a décidé de nous raser la tête...</p>
+                        <span class="article-tag">Vie</span>
+                    </div>
+                </div>
+                <div class="article-card" data-article-id="h2">
+                    <div class="article-image"><img src="images/rando/teaam.jpg"></div>
+                    <div class="article-content">
+                        <div class="article-date">Juin 2024</div>
+                        <h3 class="article-title">Randonnée avec les boyzz</h3>
+                        <p class="article-excerpt">Avec mes deux meilleurs copains, on est parti faire une randonnée jusqu'au cirque de Gavarnie. Ca ne s'est pas passé comme prévu mais c'était très sympa !</p>
+                        <span class="article-tag">Vie</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal pour lire les articles -->
+    <div id="articleModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-body">
+                <h2 id="modalTitle"></h2>
+                <div class="modal-meta">
+                    <span id="modalDate" class="modal-date"></span>
+                    <span id="modalTag" class="modal-tag"></span>
+                </div>
+                <div id="modalBody" class="modal-text"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Données des histoires -->
+    <script type="application/json" id="articlesData">
+    {
+        "h1": {
+            "title": "Rasage de tête",
+            "date": "Avril 2023",
+            "tag": "Vie",
+            "content": "<h3>Moi avant</h3><img src='images/cheveux/julesav.jpeg' alt='Début'><h3>Pol avant</h3><img src='images/cheveux/polav.jpg' alt='Début 2'><h3>Le début des problèmes</h3><img src='images/cheveux/justav.JPG' alt='Choix'><h3>Ca tombe...</h3><img src='images/cheveux/polp.JPG' alt='Voyage'><h3>Calvitie puissance 1000</h3><img src='images/cheveux/julesp.JPG' alt='Mystère'><h3>Tchoupi et Tchoupi !</h3><img src='images/cheveux/ap.JPG' alt='Amitié'>"
+        },
+
+        "h2": {
+            "title": "Randonnée avec les boyzz",
+            "date": "2025",
+            "tag": "Vie",
+            "content": "<h3>Le début d'une aventure</h3><img src='image1.jpg' alt='Début'><h3>Une rencontre inattendue</h3><img src='image2.jpg' alt='Rencontre'><h3>Un choix difficile</h3><img src='image3.jpg' alt='Choix'><h3>Le voyage commence</h3><img src='image4.jpg' alt='Voyage'><h3>Un mystère à résoudre</h3><img src='image5.jpg' alt='Mystère'><h3>Un ami fidèle</h3><img src='image6.jpg' alt='Amitié'><h3>La tempête approche</h3><img src='image7.jpg' alt='Tempête'><h3>La lumière au bout du chemin</h3><img src='image8.jpg' alt='Lumière'>"
+        }
+    }
+    </script>
+
+    <footer>
+        <p>&copy; 2025 SammBlog. Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
